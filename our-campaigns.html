@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore our campaigns and discover how you can contribute to making a significant environmental impact.">
+
+    <!-- Page Title -->
+    <title>Our Campaigns - Ecoaid</title>
+
+    <!-- OpenGraph Metadata -->
+    <meta property="og:title" content="Our Campaigns - Ecoaid">
+    <meta property="og:description" content="Explore our campaigns and discover how you can contribute to making a significant environmental impact.">
+    <meta property="og:image" content="https://ecoaiduk.com/media/images/ecoaid-uk-charity.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ecoaiduk.com/our-campaigns">
+
+    <!-- Twitter Metadata -->
+    <meta name="twitter:title" content="Our Campaigns - Ecoaid">
+    <meta name="twitter:description" content="Explore our campaigns and discover how you can contribute to making a significant environmental impact.">
+    <meta name="twitter:image" content="https://ecoaiduk.com/media/images/ecoaid-uk-charity.png">
+    <meta name="twitter:type" content="website">
+    <meta name="twitter:url" content="https://ecoaiduk.com/our-campaigns">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Toolbar Color for Safari -->
+    <meta name="theme-color" content="#5d7b51">
+
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="styles/main.css">
+    
+    <!-- Pre-loading -->
+    <link rel="preload" href="styles/main.css" as="style">
+    <link rel="preload" href="favicon.png" as="image">
+    <link rel="preload" href="scripts/header.js" as="script">
+    <link rel="preload" href="media/videos/forest-fallback-three-min.png" as="image">
+
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.png" type="image/png">
+
+    <!-- JS -->
+    <script src="scripts/banner-header.js"></script>
+    <script src="scripts/cookies.js"></script>
+    <script src="scripts/menu.js"></script>
+
+    <!-- In-Head Styling -->
+    <style>
+
+        .campaign-container {
+            padding: 0 40px;
+        }
+
+        .campaign-item {
+            display: flex;
+        }
+
+        .campaign-img {
+            width: 40%;
+        }
+
+        .campaign-img img {
+            width: 100%;
+            height: auto;
+            transition: all ease 0.16s;
+        }
+
+        .campaign-img img:hover {
+            transform: scale(1.01);
+            transition: all ease 0.16s;
+        }
+
+        .campaign-content {
+            width: 60%;
+            padding-left: 60px;
+        }
+        
+        .campaign-content a {
+            transform: scale(0.9) translateX(-14px);
+        }
+
+        .campaign-progress-section {
+            margin: 30px 0;
+        }
+
+        .campaign-progress-section p {
+            margin-top: 10px;
+        }
+
+        .campaign-progress-section p {
+            color: var(--clr-mist);
+            font-size: 1rem;
+        }
+
+        .campaign-progress-bar {
+            width: 100%;
+            height: 20px;
+            background-color: var(--clr-fog);
+            border-radius: 30px 0 30px 0;
+        }
+
+        .campaign-progress {
+            height: 20px;
+            border-radius: 30px 1px 1px 0;
+            margin-top: 30px;
+            transition: all 0.25s ease;
+        }
+
+        .campaign-progress:hover {
+            filter: brightness(1.08);
+            transition: all 0.1s ease;
+        }
+
+        @media (max-width: 1308px) {
+            .campaign-container {
+                padding: 0 120px;
+                transition: all 0.3s ease;
+            }
+
+            .campaign-item {
+                flex-direction: column;
+            }
+
+            .campaign-content {
+                width: auto;
+                padding: 0;
+            }
+
+            .campaign-img {
+                width: auto;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .campaign-container {
+                padding: 0;
+                transition: all 0.3s ease;
+            }
+        }
+    </style>  
+</head>
+
+
+<body>
+<!-- Top Header -->
+<header class="header-config"> 
+    <a href="https://ecoaiduk.com/" title="Ecoaid - UK">
+        <svg class="header-logo" width="150" height="35.633" viewBox="0 0 484 115" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M44.8743 76.2913C43.6743 72.6913 37.0409 65.7913 33.8743 62.7913H81.3743C78.5743 52.7913 72.5409 46.958 69.8743 45.2914C48.2743 32.8914 34.8743 49.458 30.8743 59.2914C24.8743 55.6914 22.3743 49.458 21.8743 46.7913C40.2743 19.9913 67.2076 27.6247 78.3743 34.7913C92.7743 43.1913 95.7076 65.958 95.3743 76.2913H44.8743Z" fill="#9BD46E"/>
+            <path d="M14.8742 67.7915C8.87422 86.5915 27.3742 105.958 37.3742 113.292C12.9742 114.892 2.87423 92.9582 0.874223 81.7915C-3.92578 56.5915 12.2076 35.6248 20.8742 28.2915C13.2742 45.4915 23.0409 58.4582 28.8742 62.7915C41.6742 71.5915 48.8742 89.4582 50.8742 97.2915C67.6742 101.292 77.5409 95.6248 80.3742 92.2915L89.8742 100.792C89.8742 100.792 70.8742 117.292 47.3742 110.792C31.3742 103.792 20.8742 99.7915 14.8742 67.7915Z" fill="#9BD46E"/>
+            <path d="M104.978 73.1737C104.978 65.6025 106.534 58.7055 109.645 52.4827C112.757 46.1561 117.217 41.1778 123.025 37.5478C128.936 33.9178 135.937 32.1028 144.027 32.1028C150.976 32.1028 157.043 33.5548 162.229 36.4588C167.518 39.2591 171.615 43.0447 174.519 47.8155C177.423 52.4827 179.134 57.6165 179.653 63.2171H165.029C164.303 58.3425 162.125 54.2458 158.495 50.927C154.865 47.5044 150.094 45.7931 144.182 45.7931C139.308 45.7931 135.004 47.0377 131.27 49.5268C127.64 52.016 124.84 55.3348 122.869 59.4834C120.898 63.632 119.913 68.1954 119.913 73.1737C119.913 78.152 120.898 82.7154 122.869 86.864C124.84 91.0126 127.64 94.3314 131.27 96.8206C135.004 99.3097 139.308 100.554 144.182 100.554C150.094 100.554 154.865 98.8948 158.495 95.576C162.125 92.1534 164.303 88.0048 165.029 83.1303H179.653C179.134 88.7308 177.423 93.9166 174.519 98.6874C171.615 103.355 167.57 107.14 162.384 110.044C157.198 112.844 151.079 114.245 144.027 114.245C136.144 114.245 129.247 112.43 123.336 108.8C117.424 105.17 112.861 100.243 109.645 94.0203C106.534 87.6937 104.978 80.7448 104.978 73.1737ZM228.182 32.1028C235.961 32.1028 242.754 33.9178 248.562 37.5478C254.474 41.1778 258.986 46.1561 262.097 52.4827C265.208 58.7055 266.764 65.6025 266.764 73.1737C266.764 80.7448 265.208 87.6937 262.097 94.0203C258.986 100.243 254.474 105.17 248.562 108.8C242.754 112.43 235.961 114.245 228.182 114.245C220.404 114.245 213.559 112.43 207.647 108.8C201.839 105.17 197.379 100.243 194.268 94.0203C191.156 87.6937 189.601 80.7448 189.601 73.1737C189.601 65.6025 191.156 58.7055 194.268 52.4827C197.379 46.1561 201.839 41.1778 207.647 37.5478C213.559 33.9178 220.404 32.1028 228.182 32.1028ZM228.182 100.554C235.442 100.554 241.199 97.9614 245.451 92.7757C249.703 87.4863 251.829 80.9523 251.829 73.1737C251.829 65.3951 249.703 58.913 245.451 53.7272C241.199 48.4378 235.442 45.7931 228.182 45.7931C220.922 45.7931 215.166 48.4378 210.914 53.7272C206.662 58.913 204.536 65.3951 204.536 73.1737C204.536 80.9523 206.662 87.4863 210.914 92.7757C215.166 97.9614 220.922 100.554 228.182 100.554ZM276.654 90.7533C276.654 75.5073 286.196 67.2101 305.279 65.8618L314.302 65.3951C321.147 65.1877 326.126 64.6691 329.237 63.8394C332.452 63.0097 334.008 61.1428 333.904 58.2388C333.697 49.5268 326.955 45.1708 313.68 45.1708C307.042 45.1708 302.22 46.3117 299.212 48.5934C296.204 50.7714 294.389 53.9865 293.767 58.2388H279.143C280.491 49.4231 284.277 42.8891 290.5 38.6368C296.723 34.2808 304.657 32.1028 314.302 32.1028C324.777 32.1028 333.126 34.6957 339.349 39.8814C345.676 44.9634 348.839 54.194 348.839 67.5731V113H333.904V105.377C333.904 102.473 334.475 99.3616 335.616 96.0427C335.719 95.7316 335.823 95.3167 335.927 94.7981C336.03 94.2796 336.03 93.8647 335.927 93.5536C335.927 93.2424 335.771 93.035 335.46 92.9313L334.993 92.7757C334.475 92.7757 334.112 93.035 333.904 93.5536C333.801 94.0721 333.697 94.3833 333.593 94.487C331.311 100.502 327.578 105.325 322.392 108.955C317.206 112.481 311.087 114.245 304.035 114.245C299.056 114.245 294.441 113.259 290.189 111.289C286.04 109.214 282.721 106.414 280.232 102.888C277.847 99.2578 276.654 95.213 276.654 90.7533ZM333.904 70.0623C332.141 72.2403 329.652 73.7441 326.437 74.5738C323.325 75.4035 318.658 76.2333 312.435 77.063C311.295 77.1667 309.22 77.426 306.213 77.8408C301.234 78.5668 297.552 79.9151 295.167 81.8857C292.782 83.7526 291.589 86.4491 291.589 89.9754C291.589 93.0868 292.73 95.6797 295.011 97.754C297.397 99.8283 300.871 100.865 305.435 100.865C310.309 100.865 314.873 99.8283 319.125 97.754C323.481 95.576 327.007 92.2053 329.704 87.6418C332.504 82.9747 333.904 77.1148 333.904 70.0623ZM366.848 0.988492H383.027V18.4125H366.848V0.988492ZM367.47 33.3474H382.405V113H367.47V33.3474ZM473.231 113H458.296V106.31C458.296 103.51 458.814 100.71 459.852 97.9096C460.266 97.0798 460.474 96.4057 460.474 95.8871C460.474 95.2648 460.163 94.9018 459.54 94.7981H459.229C458.711 94.7981 458.296 95.2648 457.985 96.1983C456.118 101.799 452.747 106.207 447.873 109.422C443.102 112.637 437.553 114.245 431.226 114.245C424.485 114.245 418.418 112.481 413.025 108.955C407.735 105.429 403.587 100.554 400.579 94.3314C397.571 88.0048 396.067 80.9523 396.067 73.1737C396.067 65.3951 397.571 58.3944 400.579 52.1715C403.587 45.845 407.735 40.9185 413.025 37.3922C418.418 33.8659 424.485 32.1028 431.226 32.1028C437.553 32.1028 443.154 33.7104 448.028 36.9255C452.903 40.1407 456.222 44.4448 457.985 49.838C458.4 51.1862 459.022 51.7048 459.852 51.3937C460.37 51.29 460.629 50.9788 460.629 50.4602C460.629 50.0454 460.526 49.6305 460.318 49.2157C460.111 48.6971 459.955 48.3341 459.852 48.1267C458.814 45.4301 458.296 42.5779 458.296 39.5702V0.988492H473.231V113ZM434.338 100.554C438.901 100.554 442.998 99.3097 446.628 96.8206C450.362 94.3314 453.214 91.0126 455.184 86.864C457.259 82.6117 458.296 78.0483 458.296 73.1737C458.296 68.2991 457.259 63.7875 455.184 59.639C453.214 55.3867 450.362 52.016 446.628 49.5268C442.998 47.0377 438.901 45.7931 434.338 45.7931C426.87 45.7931 421.114 48.4378 417.069 53.7272C413.025 58.913 411.002 65.3951 411.002 73.1737C411.002 80.9523 413.025 87.4863 417.069 92.7757C421.114 97.9614 426.87 100.554 434.338 100.554Z" fill="#9BD46E"/>
+        </svg>
+    </a>
+    <nav>
+        <ul id="nav-secondary" class="nav-links rtl__nav">
+            <li><a href="contact-us.html">Contact Us</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="page-not-found.html">Search<img class="ico" src="media/icons/Search-Icon.svg" alt="" width="20" draggable="false"></a></li>
+        </ul>
+        <ul id="hamburger-menu" class="menu-btn">
+            <li class="hbg-menu"><a id="open-hbg-two"><img class="hamburger-menu-icon" src="media/icons/Menu-Icon.svg" alt="" width="35" draggable="false"></a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- Bottom Header -->
+<header class="secondary-header">
+    <nav>
+        <ul id="nav-primary" class="nav-links">
+            <li><a href="https://ecoaiduk.com/">Home</a></li>
+            <li><a href="about-us.html">About Us</a></li>
+            <li><a href="our-campaigns.html">Our Campaigns</a></li>
+            <li><a href="news-&-media.html">News &amp; Media</a></li>
+            <li><a href="donate.html">Donate</a></li>        
+        </ul>
+        <ul class="nav-links rtl__nav">
+            <li class="menu-item"><a id="open-hbg-one">Menu<img class="ico" src="media/icons/Menu-Icon.svg" alt="" width="20" draggable="false"></a></li>
+        </ul>
+    </nav>
+</header>
+
+
+    <main>
+
+<!-- Hero Banner Section -->
+        <section>
+            <div id="hb-campaign" class="hero-other">
+                <div class="hero-text">
+                    <h1>Our Campaigns</h1>
+                    <p>Explore our campaigns and discover how you can contribute to making a significant environmental impact.</p>
+                </div>
+            </div>
+        </section>
+ <!-- End of Hero Banner Section -->
+
+
+ <!-- Campaign -->
+        <section>
+            <div class="container">
+                <div class="campaign-container">
+                    <div class="campaign-item">
+                        <div class="campaign-img">
+                            <img src="media/images/pexels-natasha-lois-756212-5685233-clipped.png" alt="Several zebras standing closely in a small open enclosure" loading="lazy">
+                        </div>
+                        <div class="campaign-content">
+                            <h2>Green Canopy Initiative</h2>
+                            <p>Join the foliage front! Support us in planting trees and expanding forests to shelter wildlife.</p>
+                            <div class="campaign-progress-section">
+                                <div class="campaign-progress-bar">
+                                    <div class="campaign-progress" style="width: 33%; background-color: var(--between-15-30);">
+                                        <div></div>
+                                    </div>
+                                </div>
+                                <p>33% complete</p>
+                            </div>
+                            <a class="leaf-btn" href="donate.html" title="Donate to support this cause">Take action<img class="leaf-btn-arrow" src="media/icons/arrow-black.svg" alt="Arrow" draggable="false" width="25"></a>
+                        </div>
+                    </div>
+                </div>
+                <hr style="margin: 50px 0;">
+            </div>
+        </section>
+ <!-- End of Campaign -->9
+
+  <!-- Campaign -->
+  <section>
+    <div class="container">
+        <div class="campaign-container">
+            <div class="campaign-item">
+                <div class="campaign-img">
+                    <img src="media/images/pexels-yigithan02-773006-clipped.jpg" alt="An Arctic polar bear relaxing on a large boulder" loading="lazy">
+                </div>
+                <div class="campaign-content">
+                    <h2>Polar Plunge for the Planet</h2>
+                    <p>Dive into action! Support polar bear habitats and marine life with your commitment today.</p>
+                    <div class="campaign-progress-section">
+                        <div class="campaign-progress-bar">
+                            <div class="campaign-progress" style="width: 52%; background-color: var(--between-30-60);">
+                                <div></div>
+                            </div>
+                        </div>
+                        <p>52% complete</p>
+                    </div>
+                    <a class="leaf-btn" href="donate.html" title="Donate to support this cause">Take action<img class="leaf-btn-arrow" src="media/icons/arrow-black.svg" alt="Arrow" draggable="false" width="25"></a>
+                </div>
+            </div>
+        </div>
+        <hr style="margin: 50px 0;">
+    </div>
+</section>
+<!-- End of Campaign -->
+ <!-- Campaign -->
+ <section>
+    <div class="container">
+        <div class="campaign-container">
+            <div class="campaign-item">
+                <div class="campaign-img">
+                    <img src="media/images/pexels-gelgas-401213-clipped.png" alt="A small plant sprouting from the soil" loading="lazy">
+                </div>
+                <div class="campaign-content">
+                    <h2>Roots for Tomorrow</h2>
+                    <p>Plant a seed, grow a future. Join us in reforesting Earth and nurturing wildlife habitats.</p>
+                    <div class="campaign-progress-section">
+                        <div class="campaign-progress-bar">
+                            <div class="campaign-progress" style="width: 93%; background-color: var(--between-60-100);">
+                                <div></div>
+                            </div>
+                        </div>
+                        <p>93% complete</p>
+                    </div>
+                    <a class="leaf-btn" href="donate.html" title="Donate to support this cause">Take action<img class="leaf-btn-arrow" src="media/icons/arrow-black.svg" alt="Arrow" draggable="false" width="25"></a>
+                </div>
+            </div>
+        </div>
+        <hr style="margin: 50px 0;">
+    </div>
+</section>
+<!-- End of Campaign -->
+ <!-- Campaign -->
+ <section>
+    <div class="container">
+        <div class="campaign-container">
+            <div class="campaign-item">
+                <div class="campaign-img">
+                    <img src="media/images/pexels-galerieb-1209978-clipped.png" alt="A view of the cityscape, with towering buildings, a winding river, and lush green trees" loading="lazy">
+                </div>
+                <div class="campaign-content">
+                    <h2>Breathe It In</h2>
+                    <p>Clean air starts here! Support our efforts to plant urban forests and create greener cities.</p>
+                    <div class="campaign-progress-section">
+                        <div class="campaign-progress-bar">
+                            <div class="campaign-progress" style="width: 12%; background-color: var(--between-0-15);">
+                                <div></div>
+                            </div>
+                        </div>
+                        <p>12% complete</p>
+                    </div>
+                    <a class="leaf-btn" href="donate.html" title="Donate to support this cause">Take action<img class="leaf-btn-arrow" src="media/icons/arrow-black.svg" alt="Arrow" draggable="false" width="25"></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- End of Campaign -->
+
+
+<hr class="reg-spacer">
+
+<!-- Newsletter -->
+        <section class="full-section">
+            <div class="container">
+                <div class="two-column-grid">
+                    <div class="column-left">
+                        <img src="media/logos/single-leaf-vector-clr--fog.svg" alt="" loading="lazy" width="150">
+                    </div>
+                    <div class="column-two">   
+                        <h2>Sign up to our monthly <span class="highlight-greener">newsletter</span></h2>
+                        <p>Stay updated on our latest environmental projects, upcoming events, get insightful tips on sustainable living, exclusive news from Ecoaid and ways you can contribute to a greener planet.</p>
+                        <div class="newsletter-fields">
+                            <form action="#" class="nl-fields">
+                                <input type="text" id="full-name" name="full-name" placeholder="Full name" required>
+                                <input type="email" id="email" name="email-address" placeholder="Email address" required>
+                                <input type="submit" id="signup" value="Subscribe">
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+<!-- End of Newsletter -->
+    </main>
+
+
+<!-- Footer -->
+<footer class="f-bt">
+    <div class="container-footer">
+        <div class="full-footer">
+            <div class="footer-top">
+                <div class="footer-page-links">
+                    <ul>
+                        <li><a href="contact-us.html">Contact Us</a></li> 
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms-of-use.html">Terms of Use</a></li>                    
+                    </ul>
+                </div>
+                <div class="footer-logo">
+                    <img src="media/logos/ecoaid-logo--clr-bamboo.svg" alt="Green Ecoaid logo" width="160" draggable="false">
+                </div>
+            </div>
+            <div class="social-media-ico">
+                <a href="https://twitter.com/ecoaiduk" target="_blank"><img src="media/icons/socials/icons8-twitterx.svg" alt="Twitter icon" title="Follow us on Twitter"></a>
+                <a href="https://instagram.com/ecoaiduk" target="_blank"><img src="media/icons/socials/icons8-instagram.svg" alt="Instagram icon" title="Follow us on Instagram"></a>
+                <a href="https://facebook.com/ecoaiduk" target="_blank"><img src="media/icons/socials/icons8-facebook.svg" alt="Facebook icon" title="Follow us on Facebook"></a>
+                <a href="https://linkedin.com/ecoaiduk" target="_blank"><img src="media/icons/socials/icons8-linkedin.svg" alt="Linkedin icon" title="Follow us on Linkedin"></a>
+            </div>
+            <hr>
+            <div class="footer-bottom">
+                <div class="copyright">
+                    <div class="copyright-info">
+                        <p>© 2024 Ecoaid. All rights reserved. <br>This site is designed for educational purposes only. </p>
+                    </div>
+                    <div class="credits">
+                      <p>Site by Uwais Latona</p>  
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- Cookies Prompt Overlay -->
+<section id="cookies-popup" class="cookies-section">
+    <div class="cookies-container">
+        <div class="cookies-content">
+            <div class="cookies-info">
+                <h2>Cookies Consent</h2>
+                <p>We use cookies to improve your browsing experience, personalise content and ads, provide social media features, and analyse our traffic.</p>
+            </div>
+            <div class="cookies-btns">
+                <a id="cookies-manage" class="alt-btn">Don't allow</a>
+                <a id="cookies-accept" class="leaf-btn">Accept</a>
+            </div>
+        </div>
+    </div>    
+</section>
+
+    <!-- Hamburger Menu -->
+    <div id="menu-popup">
+        <div class="hbg-menu-box">
+            <div class="hbg-menu-container">
+                <nav>
+                    <ul class="hbg-menu-items">
+                        <li class="hbg-menu-link"><a href="https://ecoaiduk.com/">Home</a></li>
+                        <li class="hbg-menu-link"><a href="about-us.html">About Us</a></li>
+                        <li class="hbg-menu-link"><a href="our-campaigns.html">Our Campaigns</a></li>
+                        <li class="hbg-menu-link"><a href="news-&-media.html">News & Media</a></li>
+                        <li class="hbg-menu-link"><a href="donate.html">Donate</a></li>
+                        <li class="hbg-menu-link"><a href="contact-us.html">Contact Us</a></li>
+                        <li class="hbg-menu-link"><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
+
